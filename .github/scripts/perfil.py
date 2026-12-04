@@ -58,6 +58,7 @@ DIGITANDO = [
     ">_  Future Red Teamer 🎯",
     ">_  Web Development & Low-Level Coding",
     ">_  Focus: Pentesting & Security Research",
+    ">_  IT Infrastructure, Networks & Linux",
 ]
 BOOT = [
     "[OK] Loading kernel modules...",
@@ -529,8 +530,9 @@ def bloco_cursos() -> str:
 
 
 def bloco_idiomas() -> str:
-    return tabela(["Idioma", "Nível", "Comprovação"],
-                  [[f"<b>{esc(idioma)}</b>", esc(nivel), esc(comprovacao)] for idioma, nivel, comprovacao in curriculo.IDIOMAS])
+    return tabela(["Idioma", "Nível", "Na prática", "Comprovação"],
+                  [[f"<b>{esc(idioma)}</b>", esc(nivel), esc(pratica), f"<sub>{esc(comprovacao)}</sub>"]
+                   for idioma, nivel, pratica, comprovacao in curriculo.IDIOMAS])
 
 
 def bloco_premios() -> str:
@@ -609,6 +611,11 @@ def bloco_sites(sites: list[dict]) -> str:
 
 def bloco_servicos() -> str:
     return '<p align="center">\n' + "\n".join(f"  <kbd>{esc(s)}</kbd>" for s in curriculo.SERVICOS) + "\n</p>"
+
+
+def bloco_clientes() -> str:
+    return tabela(["Cliente", "O que fiz"],
+                  [[f"<b>{esc(nome)}</b>", esc(trabalho)] for nome, trabalho in curriculo.CLIENTES])
 
 
 def bloco_perfis() -> str:
@@ -771,7 +778,8 @@ def main() -> int:
     blocos = {"historia": bloco_historia(), "trajetoria": bloco_trajetoria(), "pesquisa": bloco_pesquisa(), "producao": bloco_producao(),
               "formacao": bloco_formacao(), "cursos": bloco_cursos(), "idiomas": bloco_idiomas(),
               "premios": bloco_premios(), "eventos": bloco_eventos(), "destaques": bloco_destaques(),
-              "servicos": bloco_servicos(), "perfis": bloco_perfis(), "emblema": bloco_emblema()}
+              "servicos": bloco_servicos(), "clientes": bloco_clientes(), "perfis": bloco_perfis(),
+              "emblema": bloco_emblema()}
     if dados:
         dias = {date.fromisoformat(d): n for d, n in dados["dias"].items()}
         s = dados["stats"]
@@ -779,9 +787,10 @@ def main() -> int:
         gravar("atividade.svg", card_atividade(tema, dias, hoje))
         gravar("terminal.svg", terminal(tema, dados, hoje))
         gravar("odometro.svg", odometro(tema, [
-            (s["contribuicoes"], "", "contribuições em 12 meses"), (s["repos"], "", "repositórios públicos"),
-            (curriculo.PROJETOS_ENTREGUES, "+", "projetos entregues"), (curriculo.total_cursos(), "", "cursos complementares"),
-            (curriculo.total_horas(), "h", "de formação complementar"), (len(curriculo.PREMIOS), "", "prêmios e destaques"),
+            (s["contribuicoes"], "", "contribuições no ano"), (s["repos"], "", "repositórios"),
+            (curriculo.CLIENTES_ATENDIDOS, "", "clientes atendidos"), (curriculo.PROJETOS_ENTREGUES, "+", "projetos entregues"),
+            (curriculo.total_cursos(), "", "cursos extras"), (curriculo.total_horas(), "h", "em cursos"),
+            (len(curriculo.PREMIOS), "", "prêmios e destaques"),
         ]))
         gravar("selos/seguidores.json", selo(numero(s["seguidores"]), legivel(tema.c2), "github", "seguidores"))
         for chave, rotulo, cor in METRICAS:

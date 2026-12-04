@@ -8,6 +8,11 @@ Telefone, endereço e e-mail pessoal ficam de fora de propósito: o README é p�
 LATTES = "http://lattes.cnpq.br/9693803343170549"
 ORCID = "https://orcid.org/0009-0007-4614-9029"
 
+
+def mes(ano: int, numero: int) -> float:
+    """Início de um mês como fração do ano, para a linha do tempo (jun/2024 = mes(2024, 6))."""
+    return ano + (numero - 1) / 12
+
 # A história contada na seção Trajetória: (período, título, texto)
 HISTORIA = [
     ("2019 a 2024", "Eletrônica antes de tudo",
@@ -18,68 +23,98 @@ HISTORIA = [
      "no IMPA, com bolsa do CNPq, estudando análise combinatória, teoria dos números e geometria. No caminho, somei três "
      "Menções Honrosas na OBMEP e uma na Olimpíada Mandacaru."),
     ("2023 a 2025", "Do ensino técnico ao primeiro trabalho",
-     "Enquanto cursava o Ensino Médio Integrado ao Técnico em Informática, entrei como estagiário de TI na FUNDART. Lá cuidei "
-     "de suporte, redes e infraestrutura, criei um sistema próprio para a Biblioteca Municipal e ajudei a preparar a "
-     "contratação do sistema definitivo em nuvem."),
+     "Enquanto cursava o Ensino Médio Integrado ao Técnico em Informática, entrei como estagiário de TI na FUNDART e logo virei "
+     "o único responsável técnico local: suporte a 40 a 50 funcionários, manutenção de 37 a 40 computadores, redes, "
+     "cabeamento e recuperação de sistemas com falha crítica. Também automatizei os empréstimos da Biblioteca Municipal e "
+     "ajudei a preparar a contratação do sistema definitivo em nuvem."),
+    ("Desde 2024", "A GBM e os primeiros clientes",
+     "Em setembro de 2024 comecei a atender como consultor de TI pela GBM Marketing Digital. Já são cerca de 40 pequenas "
+     "empresas e profissionais em São Sebastião e Ubatuba, com suporte, domínio, DNS, e-mail, sites publicados com HTTPS "
+     "e dashboards de indicadores."),
     ("Desde 2026", "Fatec, pesquisa e comunidade",
      "Entrei em Análise e Desenvolvimento de Sistemas na Fatec São Sebastião e passei a unir código e impacto público: pesquisa "
-     "em integração segura na saúde, extensão em inclusão digital e o 1º lugar na 1ª Litoral Game Jam. Tudo isso com o foco "
-     "na Segurança da Informação como direção de carreira."),
+     "em integração segura e resiliente de dados de saúde, extensão em inclusão digital e o 1º lugar na 1ª Litoral Game Jam."),
+    ("Próximo passo", "Segurança ofensiva",
+     "Busco estágio ou vaga júnior em Segurança da Informação e Infraestrutura de TI. O destino é a segurança ofensiva, "
+     "Red Team e Pentest, e é para lá que direciono os meus estudos."),
 ]
 
 # (período, cargo, instituição, explicação, [atividades])
 EXPERIENCIA = [
-    ("Desde 2026", "Bolsista de Pesquisa e Desenvolvimento (PIBICT)", "Fatec São Sebastião · CEETEPS",
-     "Trabalho na ligação entre o sistema de saúde e o WhatsApp, para que agendamentos e avisos cheguem a quem precisa, mesmo quando a comunicação falha.", [
-         "Investigação, modelagem e implementação de integrações seguras de agendamento e notificação com o e-SUS PEC, usando a API do WhatsApp (Meta Business Platform).",
-         "Mecanismos automatizados de contingência para falhas de comunicação, tratamento de exceções em tempo real e resiliência na entrega de mensagens críticas de saúde.",
-         "Arquitetura orientada a serviços, consumo de APIs RESTful e análise de requisitos de segurança de dados e privacidade em sistemas públicos de saúde.",
+    ("Desde set/2026", "Bolsista de Iniciação Científica e Tecnológica (PIBICT)", "Fatec São Sebastião · Centro Paula Souza",
+     "Pesquiso uma plataforma resiliente, integrada ao e-SUS PEC do Ministério da Saúde, para reduzir as faltas em consultas da "
+     "Atenção Primária de São Sebastião. Orientação do prof. Douglas Fabiano Lourenço, em coautoria com a prof.ª Carla Fabiane "
+     "Calixto da Silva Soares.", [
+         "Desenvolvimento em Python da integração com a API do WhatsApp Business Platform (Meta), com lembretes interativos para o paciente confirmar ou desmarcar a consulta.",
+         "Privacidade e LGPD desde a concepção: dados de saúde tratados como sensíveis, controle de acesso por perfil (RBAC), trilha de auditoria e relatórios só com dados agregados.",
+         "Resiliência: contingência automática entre WhatsApp, SMS e e-mail, e experimento de injeção de falhas (engenharia do caos) com meta de recuperação em menos de 60 segundos, sem perda de registros.",
+         "Arquitetura orientada a serviços, consumo de APIs RESTful e tratamento de exceções em tempo real.",
+         "Resumo publicado e apresentado no SICLN 2026, no IFSP Caraguatatuba.",
      ]),
-    ("Desde 2026", "Projeto de Inclusão Digital para a Comunidade", "CEETEPS (extensão)",
-     "Levo informática básica e ferramentas digitais para quem está começando, ajudando a desenvolver competências tecnológicas na comunidade.", [
-         "Apoio à gestão e ao planejamento pedagógico do curso.",
+    ("Desde ago/2026", "Monitor de Extensão: Projeto de Inclusão Digital", "Fatec São Sebastião · Centro Paula Souza",
+     "Levo informática básica e ferramentas digitais para quem está começando, em uma turma de cerca de 10 alunos da comunidade.", [
+         "Monitoria presencial nas aulas de informática básica e ferramentas digitais.",
+         "Apoio ao planejamento pedagógico e à gestão do curso.",
          "Divulgação e marketing das turmas.",
-         "Monitoria presencial em sala de aula.",
      ]),
-    ("2024 a 2025", "Estagiário Técnico em Informática", "FUNDART · Fundação de Arte e Cultura de Ubatuba",
-     "Foi a minha escola de TI na prática: do chamado de suporte à infraestrutura, e do código ao processo de contratação pública.", [
-         "Suporte técnico presencial e remoto: formatação e manutenção de computadores, softwares corporativos, e-mails institucionais, redes e impressoras.",
-         "Diagnóstico e manutenção de hardware, roteadores, switches e cabeamento estruturado.",
-         "Inventário de hardware e software e manuais de uso para os funcionários.",
-         "Desenvolvimento de um sistema próprio de suporte transitório para o controle da Biblioteca Municipal.",
-         "Levantamento de requisitos, ETP, Termo de Referência e avaliação de Prova de Conceito para contratar e migrar o sistema definitivo em nuvem (SaaS).",
+    ("Desde set/2024", "Consultor de TI (Infraestrutura e Web)", "GBM Marketing Digital · autônomo",
+     "Atendo pequenas empresas e profissionais liberais de São Sebastião e Ubatuba: cerca de 40 clientes desde 2024, "
+     "do computador que não liga ao site no ar com HTTPS.", [
+         "Suporte e infraestrutura: manutenção de computadores, instalação e configuração de softwares, suporte a usuários e resolução de problemas de rede.",
+         "Domínios e publicação: configuração de domínio, DNS e e-mails, e deploy dos sites com HTTPS (certificado SSL).",
+         "Desenvolvimento web: sites institucionais, landing pages e portfólios em PHP, JavaScript, HTML5, CSS3, Bootstrap, React e Framer.",
+         "Dados: dashboards de indicadores para as rotinas contábeis e administrativas da Taiga Contabilidade.",
      ]),
-    ("2022 a 2025", "Iniciação Científica Júnior (PIC-OBMEP)", "IMPA · CNPq",
+    ("Jun/2024 a dez/2025", "Estagiário Técnico em Informática", "FUNDART · Fundação de Arte e Cultura de Ubatuba",
+     "Fui o único responsável técnico local pela infraestrutura de TI da fundação, reportando à diretoria administrativa. "
+     "Foi a minha escola de TI na prática: do chamado de suporte à rede, e do código ao processo de contratação pública.", [
+         "Continuidade: suporte N1/N2, presencial e remoto, a 40 a 50 funcionários, e acionamento da operadora nas quedas de internet.",
+         "Infraestrutura e rede: manutenção preventiva e corretiva de 37 a 40 computadores, notebooks, impressoras, câmeras, switches e roteadores, com montagem e crimpagem de cabeamento estruturado RJ45.",
+         "Acessos: gestão das senhas dos usuários e configuração dos e-mails institucionais.",
+         "Recuperação de dados e de sistemas com falha crítica usando Hiren's Boot e Ventoy.",
+         "Gestão de ativos: inventário de hardware e software e manuais de uso para os funcionários.",
+         "Avaliação de fornecedor: ETP e Termo de Referência (ago a out/2024) e equipe de apoio na Prova de Conceito (dez/2024) para contratar um software SaaS em nuvem para a Biblioteca Pública Municipal.",
+         "Automação: sistema de empréstimos da Biblioteca em Google Sheets, com prazos e multas calculados por fórmulas (jan a fev/2025), como solução transitória até a implantação do SaaS.",
+         "Especificações técnicas de computadores, dispositivos móveis e periféricos para pregões eletrônicos.",
+     ]),
+    ("2022 a 2025", "Bolsista de Iniciação Científica Júnior (PIC/OBMEP)", "IMPA · CNPq",
      "Quatro edições seguidas de estudo aprofundado, a partir do desempenho na olimpíada de matemática, com bolsa de Iniciação Científica Júnior do CNPq.", [
-         "Participação consecutiva nas edições 16, 17, 18 e 19 do programa, com bolsa do CNPq.",
+         "Participação consecutiva nas edições 16, 17, 18 e 19 do programa, de 2022 a 2025.",
          "Matemática avançada, raciocínio lógico, análise combinatória, teoria dos números, geometria e resolução de problemas.",
      ]),
 ]
 
 # Barras da linha do tempo: (rótulo, início, fim, faixa). Fim None = até hoje;
-# o fim é exclusivo (2026 significa até o fim de 2025).
+# o fim é exclusivo (2026 significa até o fim de 2025). Use mes() para começar
+# ou terminar no meio do ano.
 LINHA_DO_TEMPO = [
     ("Ubatubasat: eletrônica e programação", 2019, 2025, "formacao"),
     ("PIC-OBMEP · IMPA", 2022, 2026, "pesquisa"),
     ("Ensino Médio Integrado ao Técnico", 2023, 2026, "formacao"),
-    ("Estágio de TI · FUNDART", 2024, 2026, "trabalho"),
-    ("ADS · Fatec São Sebastião", 2026, None, "formacao"),
-    ("Pesquisa PIBICT · e-SUS PEC + API Meta", 2026, None, "pesquisa"),
-    ("Extensão: Inclusão Digital", 2026, None, "trabalho"),
+    ("Estágio de TI · FUNDART", mes(2024, 6), 2026, "trabalho"),
+    ("Consultor de TI · GBM Marketing Digital", mes(2024, 9), None, "trabalho"),
+    ("ADS · Fatec São Sebastião", mes(2026, 2), None, "formacao"),
+    ("Extensão: Inclusão Digital", mes(2026, 8), None, "trabalho"),
+    ("Pesquisa PIBICT · e-SUS PEC + API Meta", mes(2026, 9), None, "pesquisa"),
 ]
 
 # (título, resumo, [(pergunta, resposta)])
 PESQUISA = [
     ("🏥 Modernização da Gestão de Fluxos e Agendamentos na Atenção Primária à Saúde de São Sebastião",
      "Integração segura ao e-SUS PEC via API Meta e mecanismos de contingência automatizados.", [
-         ("O que é", "Uma pesquisa sobre como tornar mais ágeis os agendamentos e os fluxos de atendimento na Atenção Primária à Saúde de São Sebastião, "
-                     "conectando o e-SUS PEC, o Prontuário Eletrônico do Cidadão, à API do WhatsApp da plataforma Meta Business."),
-         ("Como funciona", "O sistema de saúde e a API conversam por uma camada de integração segura, baseada em APIs RESTful e em uma arquitetura orientada a serviços, "
-                           "que leva agendamentos e notificações até o paciente."),
-         ("Quando algo falha", "Mensagens de saúde são críticas e não podem se perder em silêncio. Por isso, mecanismos automatizados de contingência "
-                               "tratam as exceções em tempo real e dão resiliência à entrega."),
-         ("Onde entra a segurança", "Por lidar com dados de saúde em um sistema público, o projeto analisa os requisitos de segurança de dados e de privacidade "
-                                    "como parte da própria integração."),
+         ("Por que existe", "Muita gente falta à consulta na Atenção Primária, e cada falta é uma vaga que outra pessoa poderia ter usado. "
+                            "A pesquisa quer reduzir esse absenteísmo em São Sebastião com lembretes que chegam a quem precisa."),
+         ("O que é", "Uma plataforma resiliente que conecta o e-SUS PEC, o Prontuário Eletrônico do Cidadão do Ministério da Saúde, "
+                     "à API do WhatsApp Business Platform, da Meta."),
+         ("Como funciona", "A integração, escrita em Python sobre APIs RESTful e uma arquitetura orientada a serviços, envia lembretes interativos: "
+                           "o paciente confirma ou desmarca a consulta na própria conversa, e a vaga pode voltar para a agenda."),
+         ("Quando algo falha", "Mensagens de saúde não podem se perder em silêncio. Se o WhatsApp cair, a mensagem segue por SMS e, depois, por e-mail. "
+                               "Para provar isso, o projeto injeta falhas de propósito (engenharia do caos) e mede quanto tempo o serviço leva para se recuperar, "
+                               "com a meta de menos de 60 segundos e nenhum registro perdido."),
+         ("Onde entra a segurança", "Dados de saúde são dados sensíveis pela LGPD, e o desenho da plataforma parte disso: controle de acesso por perfil (RBAC), "
+                                    "trilha de auditoria e relatórios apenas com dados agregados."),
+         ("Quem faz", "Sou o bolsista PIBICT do projeto, com orientação do prof. Douglas Fabiano Lourenço e coautoria da prof.ª Carla Fabiane Calixto da Silva Soares, "
+                      "na Fatec São Sebastião."),
      ]),
     ("📐 Programa de Iniciação Científica Júnior: PIC/OBMEP",
      "Programa do IMPA, com apoio do CNPq, para quem se destaca na OBMEP.", [
@@ -103,7 +138,7 @@ PRODUCAO_TECNICA = [
 
 # (período, curso, instituição)
 FORMACAO = [
-    ("Desde 2026", "Análise e Desenvolvimento de Sistemas (graduação)", "Fatec São Sebastião · CEETEPS"),
+    ("2026 a 2028", "Análise e Desenvolvimento de Sistemas (graduação tecnológica, em andamento)", "Fatec São Sebastião · Centro Paula Souza"),
     ("2023 a 2025", "Ensino Médio Integrado ao Técnico em Informática", "EM Pres. Tancredo de Almeida Neves"),
 ]
 
@@ -134,11 +169,11 @@ CURSOS = {
     ]),
 }
 
-# (idioma, nível, comprovação)
+# (idioma, nível, na prática, comprovação)
 IDIOMAS = [
-    ("Português", "Nativo", "Língua materna"),
-    ("Inglês", "Intermediário (B1)", "Certificado pelo CCAA · 152h · 2024 a 2025"),
-    ("Inglês aeronáutico", "Aviation English Level 3", "STP TRAINAIR PLUS OACI · ANAC · 2026"),
+    ("Português", "Nativo", "Compreende, fala, lê e escreve bem", "Língua materna"),
+    ("Inglês", "Intermediário (B1)", "Lê e compreende bem; fala e escreve razoavelmente", "Certificado pelo CCAA · 152h · 2024 a 2025"),
+    ("Inglês aeronáutico", "Aviation English Level 3", "Comunicação em inglês na aviação, na escala da OACI", "STP TRAINAIR PLUS OACI · ANAC · 2026"),
 ]
 
 # (ano, título, detalhe, nível) — nível define a medalha: ouro, prata, bronze ou marca
@@ -194,9 +229,21 @@ DESTAQUES = [
 ]
 
 # Portfólio (gbm-mkt.netlify.app)
-SERVICOS = ["Desenvolvimento Web", "Design Visual", "Programação", "Gerenciamento de Conteúdo",
-            "Prototipagem Digital", "Design UI/UX", "Design Gráfico", "Edição de Imagens"]
+SERVICOS = ["Suporte e Infraestrutura de TI", "Domínio, DNS e E-mail", "Deploy com HTTPS",
+            "Desenvolvimento Web", "Dashboards de Indicadores", "Design Visual", "Programação",
+            "Gerenciamento de Conteúdo", "Prototipagem Digital", "Design UI/UX", "Design Gráfico",
+            "Edição de Imagens"]
 PROJETOS_ENTREGUES = 30
+CLIENTES_ATENDIDOS = 40  # "cerca de 40", desde set/2024
+# Clientes da consultoria citados no LinkedIn: (nome, o que fiz)
+CLIENTES = [
+    ("Taiga Contabilidade", "Dashboards de indicadores para as rotinas contábeis e administrativas, e suporte técnico"),
+    ("Noori Contabilidade", "Consultoria de TI"),
+    ("Loc Andaimes", "Site institucional, gerenciamento do Instagram e suporte técnico"),
+    ("Relicário P2", "Site institucional"),
+    ("Luiz Cesar Corretor de Imóveis", "Site imobiliário com catálogo, busca e painel de gestão, em PHP e MySQL"),
+    ("Portfel", "Suporte técnico aos consultores financeiros"),
+]
 # (perfil, nome, trabalho)
 PERFIS = [
     ("gbm_mkt", "GBM Marketing Digital", "Perfil oficial, com cases e novidades"),

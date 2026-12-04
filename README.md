@@ -48,9 +48,11 @@
 
 ## `0x01` O Que Eu Faço
 
-**Desenvolvimento web, automação, integração de APIs e Segurança da Informação**, com experiência prática no setor público e em projetos para empresas.
+**Segurança da Informação e Infraestrutura de TI**, com redes, Linux e Python no dia a dia, e também integração de APIs, automação e desenvolvimento web. Experiência prática no setor público, na pesquisa em saúde e com cerca de 40 clientes.
 
 **Linguagens:** Python · C++ · C · PHP · JavaScript · HTML · CSS · Bash · MySQL
+
+**Ferramentas:** Flask · React · Bootstrap · SQLite · Selenium · n8n · Git · Linux (CLI) · Windows · Figma · Netlify · Vercel
 
 <sub><code>$ ls -la ~/arsenal</code>  ·  clique em uma linguagem para ver os repositórios dela</sub>
 
@@ -64,8 +66,17 @@
   <a href="https://github.com/GuiiBM?tab=repositories&amp;language=css" title="CSS"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="48" alt="CSS" /></a>
   <a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="48" alt="MySQL" /></a>
   <br />
+  <a href="https://flask.palletsprojects.com" title="Flask"><img src="https://skillicons.dev/icons?i=flask&amp;theme=dark" width="48" alt="Flask" /></a>
+  <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="48" alt="React" /></a>
+  <a href="https://getbootstrap.com" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" width="48" alt="Bootstrap" /></a>
+  <a href="https://www.sqlite.org" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="48" alt="SQLite" /></a>
+  <a href="https://www.selenium.dev" title="Selenium"><img src="https://skillicons.dev/icons?i=selenium&amp;theme=dark" width="48" alt="Selenium" /></a>
+  <a href="https://www.figma.com" title="Figma"><img src="https://skillicons.dev/icons?i=figma&amp;theme=dark" width="48" alt="Figma" /></a>
+  <a href="https://vercel.com" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" width="48" alt="Vercel" /></a>
+  <br />
   <a href="https://linuxmint.com" title="Linux"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="48" alt="Linux" /></a>
   <a href="https://www.kali.org" title="Kali Linux"><img src="https://skillicons.dev/icons?i=kali&amp;theme=dark" width="48" alt="Kali Linux" /></a>
+  <a href="https://www.microsoft.com/windows" title="Windows"><img src="https://skillicons.dev/icons?i=windows&amp;theme=dark" width="48" alt="Windows" /></a>
   <a href="https://github.com/GuiiBM?tab=repositories&amp;language=shell" title="Bash"><img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" width="48" alt="Bash" /></a>
   <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" alt="Git" /></a>
   <a href="https://github.com/GuiiBM" title="GitHub"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" alt="GitHub" /></a>
@@ -87,17 +98,22 @@
 
 | Área | Na prática |
 | --- | --- |
-| 🛡️ **Segurança** | AES-256 e esteganografia no Verto, coleta OSINT, requisitos de segurança e privacidade na pesquisa, cursos da Cisco, USP e CEETEPS |
-| 🌐 **Web** | PHP, JavaScript, Python com Flask, Framer e Netlify, em mais de 30 projetos entregues |
-| 🔌 **APIs e integração** | e-SUS PEC com a API do WhatsApp, APIs RESTful e arquitetura orientada a serviços |
-| 🤖 **Automação e IA** | Python e Bash, Selenium, Demucs, rembg e faster-whisper |
-| 🖧 **Infraestrutura** | Suporte técnico, roteadores, switches, cabeamento estruturado, inventário e manuais de uso na FUNDART |
-| 📋 **Contratação pública** | ETP, Termo de Referência e avaliação de Prova de Conceito para software SaaS |
+| 🛡️ **Segurança** | AES-256 e esteganografia no Verto, coleta OSINT, gestão de senhas e acessos na FUNDART, cursos da Cisco, USP e CEETEPS |
+| 🔐 **Privacidade e LGPD** | Dados de saúde tratados como sensíveis desde a concepção: RBAC, trilha de auditoria e relatórios só com dados agregados |
+| ♻️ **Resiliência** | Contingência automática entre WhatsApp, SMS e e-mail e injeção de falhas (engenharia do caos), com meta de recuperação em menos de 60 s |
+| 🖧 **Infraestrutura e redes** | Único técnico de uma fundação: suporte N1/N2 a 40–50 pessoas, 37–40 computadores, switches, roteadores e crimpagem RJ45 |
+| 🚑 **Recuperação** | Dados e sistemas com falha crítica recuperados com Hiren's Boot e Ventoy |
+| 🌍 **Domínios e publicação** | Domínio, DNS, e-mail e deploy com HTTPS (SSL) para os clientes da GBM |
+| 🌐 **Web** | PHP, JavaScript, React, Bootstrap, Python com Flask, Framer e Netlify, em mais de 30 projetos entregues |
+| 🔌 **APIs e integração** | Integração em Python do e-SUS PEC com a API do WhatsApp Business, APIs RESTful e arquitetura orientada a serviços |
+| 🤖 **Automação e IA** | Python e Bash, Selenium, n8n, Google Sheets com fórmulas avançadas, Demucs, rembg e faster-whisper |
+| 📊 **Dados** | Dashboards de indicadores para as rotinas contábeis e administrativas da Taiga Contabilidade |
+| 📋 **Contratação pública** | ETP, Termo de Referência, Prova de Conceito para software SaaS e especificações técnicas para pregões eletrônicos |
 | 🛰️ **Eletrônica** | Seis módulos do Ubatubasat, somando 540h de eletrônica e programação |
 | 📐 **Lógica e matemática** | Quatro edições do PIC-OBMEP: combinatória, teoria dos números e geometria |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GuiiBM/GuiiBM/output/odometro.svg" width="100%" alt="Em números: contribuições, repositórios, projetos entregues, cursos, horas de formação e prêmios" />
+  <img src="https://raw.githubusercontent.com/GuiiBM/GuiiBM/output/odometro.svg" width="100%" alt="Em números: contribuições, repositórios, clientes atendidos, projetos entregues, cursos, horas de formação e prêmios" />
 </div>
 
 <div align="center">
@@ -109,15 +125,21 @@
 
 ## `0x02` Sobre Mim
 
-Graduando em **Análise e Desenvolvimento de Sistemas** na Fatec, bolsista de Iniciação Científica e Tecnológica (**PIBICT-CEETEPS**) e **Técnico em Informática**, formado no Ensino Médio Integrado. Atuo com desenvolvimento web, suporte e consultoria em TI, com experiência prática no setor público em soluções de automação e na elaboração de Estudos Técnicos Preliminares (ETP), Termos de Referência (TR) e avaliação de Prova de Conceito (PoC) para contratação de software SaaS.
+Trabalho onde **infraestrutura de TI, dados sensíveis e continuidade de serviço** se encontram.
 
-Tenho histórico de premiações em olimpíadas científicas (medalhista e menções honrosas na OBMEP), fui bolsista do PIC-OBMEP (IMPA) e integro um projeto de pesquisa sobre a modernização e a integração de sistemas na Atenção Primária à Saúde via APIs.
+Fui o **único responsável técnico pela TI de uma fundação municipal**, a FUNDART, e hoje pesquiso, como bolsista **PIBICT do Centro Paula Souza**, uma plataforma resiliente integrada ao **e-SUS PEC**, do Ministério da Saúde, para reduzir as faltas em consultas da Atenção Primária de São Sebastião. O projeto trata dados de saúde como dados sensíveis desde a concepção (LGPD) e mede, com injeção controlada de falhas, quanto tempo o serviço leva para se recuperar quando as integrações oficiais caem.
+
+Sou graduando em **Análise e Desenvolvimento de Sistemas** na Fatec São Sebastião e **Técnico em Informática**, formado no Ensino Médio Integrado. Pela GBM Marketing Digital, atendo cerca de 40 pequenas empresas e profissionais com suporte de TI, domínio, DNS, e-mail e sites publicados com HTTPS. A base analítica vem de 4 anos como bolsista de Iniciação Científica Júnior do IMPA/CNPq, com medalha de bronze e quatro menções honrosas em olimpíadas de matemática.
+
+> [!TIP]
+> **Busco estágio ou vaga júnior em Segurança da Informação e Infraestrutura de TI.** O objetivo é seguir para a segurança ofensiva (Red Team e Pentest), e é para lá que direciono meus estudos. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/guilherme-batistela-machado/).
 
 > **Diretório Operacional:**
-> - 🎯 **Alvo**: Dominar técnicas de Segurança Ofensiva (Red Team), análise de vulnerabilidades e exploração web.
+> - 🎯 **Alvo**: Dominar técnicas de Segurança Ofensiva (Red Team e Pentest), análise de vulnerabilidades e exploração web.
+> - 🔎 **Agora**: Aberto a estágio ou vaga júnior em Segurança da Informação e Infraestrutura de TI.
 > - ⚡ **Mentalidade**: Entender como os sistemas são construídos (C, C++, PHP, JS, Python) para entender exatamente como quebrá-los e blindá-los.
 > - 🤖 **Automação**: Scripts em Python e Bash para tirar do caminho todo trabalho repetitivo.
-> - 🔬 **Pesquisa**: Integrações seguras entre sistemas públicos de saúde e APIs, com contingência automatizada.
+> - 🔬 **Pesquisa**: Integração segura e resiliente de dados de saúde, com LGPD desde a concepção e contingência automatizada.
 > - 🌐 **Onde me achar**: portfólio em [gbm-mkt.netlify.app](https://gbm-mkt.netlify.app) e todos os links em [mypersonallinks.netlify.app](https://mypersonallinks.netlify.app).
 
 <div align="center">
@@ -132,16 +154,21 @@ Tenho histórico de premiações em olimpíadas científicas (medalhista e menç
   "nome": "Guilherme Batistela Machado",
   "graduacao": "Análise e Desenvolvimento de Sistemas @ Fatec São Sebastião",
   "ensino_medio": "Integrado ao Técnico em Informática",
-  "pesquisa": "PIBICT-CEETEPS: integração segura do e-SUS PEC via API Meta",
-  "foco_carreira": "Segurança da Informação / Red Team",
+  "pesquisa": "PIBICT-CEETEPS: plataforma resiliente integrada ao e-SUS PEC via API Meta",
+  "trabalho": "Consultor de TI (Infraestrutura e Web) @ GBM Marketing Digital",
+  "experiencia_anterior": "Único técnico de TI da FUNDART (jun/2024 a dez/2025)",
+  "procurando": "Estágio ou vaga júnior em Segurança da Informação e Infraestrutura de TI",
+  "foco_carreira": "Segurança Ofensiva: Red Team e Pentest",
   "stack_desenvolvimento": ["Python", "C++", "C", "PHP", "JavaScript", "Bash"],
   "domínios": [
-    "Segurança Ofensiva",
-    "Desenvolvimento Web",
+    "Segurança da Informação",
+    "Infraestrutura de TI e Redes",
+    "Privacidade e LGPD",
+    "Integração de APIs",
     "Automação & Scripts",
-    "Integração de APIs"
+    "Desenvolvimento Web"
   ],
-  "idiomas": ["Português (nativo)", "Inglês (B1)"],
+  "idiomas": ["Português (nativo)", "Inglês (B1)", "Aviation English Level 3"],
   "daily_driver": "Linux Mint",
   "lattes": "http://lattes.cnpq.br/9693803343170549",
   "orcid": "https://orcid.org/0009-0007-4614-9029",
@@ -168,14 +195,20 @@ Comecei pelo hardware. No curso Ubatubasat, na EM Pres. Tancredo de Almeida Neve
 Em 2021 veio a Medalha de Bronze na 16ª OBMEP. De 2022 a 2025, participei de quatro edições seguidas do PIC-OBMEP, no IMPA, com bolsa do CNPq, estudando análise combinatória, teoria dos números e geometria. No caminho, somei três Menções Honrosas na OBMEP e uma na Olimpíada Mandacaru.</p>
 
 <p><kbd>2023 a 2025</kbd> <b>Do ensino técnico ao primeiro trabalho</b><br />
-Enquanto cursava o Ensino Médio Integrado ao Técnico em Informática, entrei como estagiário de TI na FUNDART. Lá cuidei de suporte, redes e infraestrutura, criei um sistema próprio para a Biblioteca Municipal e ajudei a preparar a contratação do sistema definitivo em nuvem.</p>
+Enquanto cursava o Ensino Médio Integrado ao Técnico em Informática, entrei como estagiário de TI na FUNDART e logo virei o único responsável técnico local: suporte a 40 a 50 funcionários, manutenção de 37 a 40 computadores, redes, cabeamento e recuperação de sistemas com falha crítica. Também automatizei os empréstimos da Biblioteca Municipal e ajudei a preparar a contratação do sistema definitivo em nuvem.</p>
+
+<p><kbd>Desde 2024</kbd> <b>A GBM e os primeiros clientes</b><br />
+Em setembro de 2024 comecei a atender como consultor de TI pela GBM Marketing Digital. Já são cerca de 40 pequenas empresas e profissionais em São Sebastião e Ubatuba, com suporte, domínio, DNS, e-mail, sites publicados com HTTPS e dashboards de indicadores.</p>
 
 <p><kbd>Desde 2026</kbd> <b>Fatec, pesquisa e comunidade</b><br />
-Entrei em Análise e Desenvolvimento de Sistemas na Fatec São Sebastião e passei a unir código e impacto público: pesquisa em integração segura na saúde, extensão em inclusão digital e o 1º lugar na 1ª Litoral Game Jam. Tudo isso com o foco na Segurança da Informação como direção de carreira.</p>
+Entrei em Análise e Desenvolvimento de Sistemas na Fatec São Sebastião e passei a unir código e impacto público: pesquisa em integração segura e resiliente de dados de saúde, extensão em inclusão digital e o 1º lugar na 1ª Litoral Game Jam.</p>
+
+<p><kbd>Próximo passo</kbd> <b>Segurança ofensiva</b><br />
+Busco estágio ou vaga júnior em Segurança da Informação e Infraestrutura de TI. O destino é a segurança ofensiva, Red Team e Pentest, e é para lá que direciono os meus estudos.</p>
 <!-- /auto:historia -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GuiiBM/GuiiBM/output/linha-do-tempo.svg" width="100%" alt="Linha do tempo de 2019 até hoje: Ubatubasat, PIC-OBMEP, Ensino Médio Integrado ao Técnico em Informática, estágio na FUNDART, ADS na Fatec, pesquisa PIBICT e extensão em inclusão digital, com as medalhas de cada ano" />
+  <img src="https://raw.githubusercontent.com/GuiiBM/GuiiBM/output/linha-do-tempo.svg" width="100%" alt="Linha do tempo de 2019 até hoje: Ubatubasat, PIC-OBMEP, Ensino Médio Integrado ao Técnico em Informática, estágio na FUNDART, consultoria de TI na GBM, ADS na Fatec, extensão em inclusão digital e pesquisa PIBICT, com as medalhas de cada ano" />
 </div>
 
 ### 💼 Experiências
@@ -183,26 +216,42 @@ Entrei em Análise e Desenvolvimento de Sistemas na Fatec São Sebastião e pass
 <!-- auto:trajetoria -->
 <table>
   <tr><td>
-    <h3>Bolsista de Pesquisa e Desenvolvimento (PIBICT)</h3>
-    <p><kbd>Desde 2026</kbd> <b>Fatec São Sebastião · CEETEPS</b></p>
-    <p>Trabalho na ligação entre o sistema de saúde e o WhatsApp, para que agendamentos e avisos cheguem a quem precisa, mesmo quando a comunicação falha.</p>
+    <h3>Bolsista de Iniciação Científica e Tecnológica (PIBICT)</h3>
+    <p><kbd>Desde set/2026</kbd> <b>Fatec São Sebastião · Centro Paula Souza</b></p>
+    <p>Pesquiso uma plataforma resiliente, integrada ao e-SUS PEC do Ministério da Saúde, para reduzir as faltas em consultas da Atenção Primária de São Sebastião. Orientação do prof. Douglas Fabiano Lourenço, em coautoria com a prof.ª Carla Fabiane Calixto da Silva Soares.</p>
     <ul>
-      <li>Investigação, modelagem e implementação de integrações seguras de agendamento e notificação com o e-SUS PEC, usando a API do WhatsApp (Meta Business Platform).</li>
-      <li>Mecanismos automatizados de contingência para falhas de comunicação, tratamento de exceções em tempo real e resiliência na entrega de mensagens críticas de saúde.</li>
-      <li>Arquitetura orientada a serviços, consumo de APIs RESTful e análise de requisitos de segurança de dados e privacidade em sistemas públicos de saúde.</li>
+      <li>Desenvolvimento em Python da integração com a API do WhatsApp Business Platform (Meta), com lembretes interativos para o paciente confirmar ou desmarcar a consulta.</li>
+      <li>Privacidade e LGPD desde a concepção: dados de saúde tratados como sensíveis, controle de acesso por perfil (RBAC), trilha de auditoria e relatórios só com dados agregados.</li>
+      <li>Resiliência: contingência automática entre WhatsApp, SMS e e-mail, e experimento de injeção de falhas (engenharia do caos) com meta de recuperação em menos de 60 segundos, sem perda de registros.</li>
+      <li>Arquitetura orientada a serviços, consumo de APIs RESTful e tratamento de exceções em tempo real.</li>
+      <li>Resumo publicado e apresentado no SICLN 2026, no IFSP Caraguatatuba.</li>
     </ul>
   </td></tr>
 </table>
 
 <table>
   <tr><td>
-    <h3>Projeto de Inclusão Digital para a Comunidade</h3>
-    <p><kbd>Desde 2026</kbd> <b>CEETEPS (extensão)</b></p>
-    <p>Levo informática básica e ferramentas digitais para quem está começando, ajudando a desenvolver competências tecnológicas na comunidade.</p>
+    <h3>Monitor de Extensão: Projeto de Inclusão Digital</h3>
+    <p><kbd>Desde ago/2026</kbd> <b>Fatec São Sebastião · Centro Paula Souza</b></p>
+    <p>Levo informática básica e ferramentas digitais para quem está começando, em uma turma de cerca de 10 alunos da comunidade.</p>
     <ul>
-      <li>Apoio à gestão e ao planejamento pedagógico do curso.</li>
+      <li>Monitoria presencial nas aulas de informática básica e ferramentas digitais.</li>
+      <li>Apoio ao planejamento pedagógico e à gestão do curso.</li>
       <li>Divulgação e marketing das turmas.</li>
-      <li>Monitoria presencial em sala de aula.</li>
+    </ul>
+  </td></tr>
+</table>
+
+<table>
+  <tr><td>
+    <h3>Consultor de TI (Infraestrutura e Web)</h3>
+    <p><kbd>Desde set/2024</kbd> <b>GBM Marketing Digital · autônomo</b></p>
+    <p>Atendo pequenas empresas e profissionais liberais de São Sebastião e Ubatuba: cerca de 40 clientes desde 2024, do computador que não liga ao site no ar com HTTPS.</p>
+    <ul>
+      <li>Suporte e infraestrutura: manutenção de computadores, instalação e configuração de softwares, suporte a usuários e resolução de problemas de rede.</li>
+      <li>Domínios e publicação: configuração de domínio, DNS e e-mails, e deploy dos sites com HTTPS (certificado SSL).</li>
+      <li>Desenvolvimento web: sites institucionais, landing pages e portfólios em PHP, JavaScript, HTML5, CSS3, Bootstrap, React e Framer.</li>
+      <li>Dados: dashboards de indicadores para as rotinas contábeis e administrativas da Taiga Contabilidade.</li>
     </ul>
   </td></tr>
 </table>
@@ -210,25 +259,28 @@ Entrei em Análise e Desenvolvimento de Sistemas na Fatec São Sebastião e pass
 <table>
   <tr><td>
     <h3>Estagiário Técnico em Informática</h3>
-    <p><kbd>2024 a 2025</kbd> <b>FUNDART · Fundação de Arte e Cultura de Ubatuba</b></p>
-    <p>Foi a minha escola de TI na prática: do chamado de suporte à infraestrutura, e do código ao processo de contratação pública.</p>
+    <p><kbd>Jun/2024 a dez/2025</kbd> <b>FUNDART · Fundação de Arte e Cultura de Ubatuba</b></p>
+    <p>Fui o único responsável técnico local pela infraestrutura de TI da fundação, reportando à diretoria administrativa. Foi a minha escola de TI na prática: do chamado de suporte à rede, e do código ao processo de contratação pública.</p>
     <ul>
-      <li>Suporte técnico presencial e remoto: formatação e manutenção de computadores, softwares corporativos, e-mails institucionais, redes e impressoras.</li>
-      <li>Diagnóstico e manutenção de hardware, roteadores, switches e cabeamento estruturado.</li>
-      <li>Inventário de hardware e software e manuais de uso para os funcionários.</li>
-      <li>Desenvolvimento de um sistema próprio de suporte transitório para o controle da Biblioteca Municipal.</li>
-      <li>Levantamento de requisitos, ETP, Termo de Referência e avaliação de Prova de Conceito para contratar e migrar o sistema definitivo em nuvem (SaaS).</li>
+      <li>Continuidade: suporte N1/N2, presencial e remoto, a 40 a 50 funcionários, e acionamento da operadora nas quedas de internet.</li>
+      <li>Infraestrutura e rede: manutenção preventiva e corretiva de 37 a 40 computadores, notebooks, impressoras, câmeras, switches e roteadores, com montagem e crimpagem de cabeamento estruturado RJ45.</li>
+      <li>Acessos: gestão das senhas dos usuários e configuração dos e-mails institucionais.</li>
+      <li>Recuperação de dados e de sistemas com falha crítica usando Hiren&#x27;s Boot e Ventoy.</li>
+      <li>Gestão de ativos: inventário de hardware e software e manuais de uso para os funcionários.</li>
+      <li>Avaliação de fornecedor: ETP e Termo de Referência (ago a out/2024) e equipe de apoio na Prova de Conceito (dez/2024) para contratar um software SaaS em nuvem para a Biblioteca Pública Municipal.</li>
+      <li>Automação: sistema de empréstimos da Biblioteca em Google Sheets, com prazos e multas calculados por fórmulas (jan a fev/2025), como solução transitória até a implantação do SaaS.</li>
+      <li>Especificações técnicas de computadores, dispositivos móveis e periféricos para pregões eletrônicos.</li>
     </ul>
   </td></tr>
 </table>
 
 <table>
   <tr><td>
-    <h3>Iniciação Científica Júnior (PIC-OBMEP)</h3>
+    <h3>Bolsista de Iniciação Científica Júnior (PIC/OBMEP)</h3>
     <p><kbd>2022 a 2025</kbd> <b>IMPA · CNPq</b></p>
     <p>Quatro edições seguidas de estudo aprofundado, a partir do desempenho na olimpíada de matemática, com bolsa de Iniciação Científica Júnior do CNPq.</p>
     <ul>
-      <li>Participação consecutiva nas edições 16, 17, 18 e 19 do programa, com bolsa do CNPq.</li>
+      <li>Participação consecutiva nas edições 16, 17, 18 e 19 do programa, de 2022 a 2025.</li>
       <li>Matemática avançada, raciocínio lógico, análise combinatória, teoria dos números, geometria e resolução de problemas.</li>
     </ul>
   </td></tr>
@@ -242,17 +294,19 @@ Entrei em Análise e Desenvolvimento de Sistemas na Fatec São Sebastião e pass
 
 <sub><code>$ grep -r 'e-SUS PEC' ~/pesquisa</code></sub>
 
-O que estudo, explicado sem jargão.
+O que estudo, explicado sem jargão: por que a pesquisa existe, como funciona e o que acontece quando algo dá errado.
 
 ### 🔬 Os projetos
 
 <!-- auto:pesquisa -->
 <table>
   <tr><td colspan="2"><h3>🏥 Modernização da Gestão de Fluxos e Agendamentos na Atenção Primária à Saúde de São Sebastião</h3><p><i>Integração segura ao e-SUS PEC via API Meta e mecanismos de contingência automatizados.</i></p></td></tr>
-  <tr><td><b>O que é</b></td><td>Uma pesquisa sobre como tornar mais ágeis os agendamentos e os fluxos de atendimento na Atenção Primária à Saúde de São Sebastião, conectando o e-SUS PEC, o Prontuário Eletrônico do Cidadão, à API do WhatsApp da plataforma Meta Business.</td></tr>
-  <tr><td><b>Como funciona</b></td><td>O sistema de saúde e a API conversam por uma camada de integração segura, baseada em APIs RESTful e em uma arquitetura orientada a serviços, que leva agendamentos e notificações até o paciente.</td></tr>
-  <tr><td><b>Quando algo falha</b></td><td>Mensagens de saúde são críticas e não podem se perder em silêncio. Por isso, mecanismos automatizados de contingência tratam as exceções em tempo real e dão resiliência à entrega.</td></tr>
-  <tr><td><b>Onde entra a segurança</b></td><td>Por lidar com dados de saúde em um sistema público, o projeto analisa os requisitos de segurança de dados e de privacidade como parte da própria integração.</td></tr>
+  <tr><td><b>Por que existe</b></td><td>Muita gente falta à consulta na Atenção Primária, e cada falta é uma vaga que outra pessoa poderia ter usado. A pesquisa quer reduzir esse absenteísmo em São Sebastião com lembretes que chegam a quem precisa.</td></tr>
+  <tr><td><b>O que é</b></td><td>Uma plataforma resiliente que conecta o e-SUS PEC, o Prontuário Eletrônico do Cidadão do Ministério da Saúde, à API do WhatsApp Business Platform, da Meta.</td></tr>
+  <tr><td><b>Como funciona</b></td><td>A integração, escrita em Python sobre APIs RESTful e uma arquitetura orientada a serviços, envia lembretes interativos: o paciente confirma ou desmarca a consulta na própria conversa, e a vaga pode voltar para a agenda.</td></tr>
+  <tr><td><b>Quando algo falha</b></td><td>Mensagens de saúde não podem se perder em silêncio. Se o WhatsApp cair, a mensagem segue por SMS e, depois, por e-mail. Para provar isso, o projeto injeta falhas de propósito (engenharia do caos) e mede quanto tempo o serviço leva para se recuperar, com a meta de menos de 60 segundos e nenhum registro perdido.</td></tr>
+  <tr><td><b>Onde entra a segurança</b></td><td>Dados de saúde são dados sensíveis pela LGPD, e o desenho da plataforma parte disso: controle de acesso por perfil (RBAC), trilha de auditoria e relatórios apenas com dados agregados.</td></tr>
+  <tr><td><b>Quem faz</b></td><td>Sou o bolsista PIBICT do projeto, com orientação do prof. Douglas Fabiano Lourenço e coautoria da prof.ª Carla Fabiane Calixto da Silva Soares, na Fatec São Sebastião.</td></tr>
 </table>
 
 <br />
@@ -300,7 +354,7 @@ Primeiro o Ensino Médio Integrado ao Técnico em Informática, e depois a gradu
 <!-- auto:formacao -->
 <table>
   <tr><th align="left">Curso</th><th align="left">Instituição</th><th align="left">Período</th></tr>
-  <tr><td><b>Análise e Desenvolvimento de Sistemas (graduação)</b></td><td>Fatec São Sebastião · CEETEPS</td><td><kbd>Desde 2026</kbd></td></tr>
+  <tr><td><b>Análise e Desenvolvimento de Sistemas (graduação tecnológica, em andamento)</b></td><td>Fatec São Sebastião · Centro Paula Souza</td><td><kbd>2026 a 2028</kbd></td></tr>
   <tr><td><b>Ensino Médio Integrado ao Técnico em Informática</b></td><td>EM Pres. Tancredo de Almeida Neves</td><td><kbd>2023 a 2025</kbd></td></tr>
 </table>
 <!-- /auto:formacao -->
@@ -311,10 +365,10 @@ Sou certificado pelo CCAA no nível B1 de inglês e tenho a certificação de pr
 
 <!-- auto:idiomas -->
 <table>
-  <tr><th align="left">Idioma</th><th align="left">Nível</th><th align="left">Comprovação</th></tr>
-  <tr><td><b>Português</b></td><td>Nativo</td><td>Língua materna</td></tr>
-  <tr><td><b>Inglês</b></td><td>Intermediário (B1)</td><td>Certificado pelo CCAA · 152h · 2024 a 2025</td></tr>
-  <tr><td><b>Inglês aeronáutico</b></td><td>Aviation English Level 3</td><td>STP TRAINAIR PLUS OACI · ANAC · 2026</td></tr>
+  <tr><th align="left">Idioma</th><th align="left">Nível</th><th align="left">Na prática</th><th align="left">Comprovação</th></tr>
+  <tr><td><b>Português</b></td><td>Nativo</td><td>Compreende, fala, lê e escreve bem</td><td><sub>Língua materna</sub></td></tr>
+  <tr><td><b>Inglês</b></td><td>Intermediário (B1)</td><td>Lê e compreende bem; fala e escreve razoavelmente</td><td><sub>Certificado pelo CCAA · 152h · 2024 a 2025</sub></td></tr>
+  <tr><td><b>Inglês aeronáutico</b></td><td>Aviation English Level 3</td><td>Comunicação em inglês na aviação, na escala da OACI</td><td><sub>STP TRAINAIR PLUS OACI · ANAC · 2026</sub></td></tr>
 </table>
 <!-- /auto:idiomas -->
 
@@ -489,11 +543,15 @@ Participo de olimpíadas desde 2021 e, mais recentemente, também de congresso, 
 
 <sub><code>$ curl -s gbm-mkt.netlify.app</code></sub>
 
-**Estratégia, design e código no mesmo lugar.** Na GBM eu cuido de cada projeto do começo ao fim, com atendimento direto e sem intermediários: sites profissionais, Instagram e identidade visual. São **mais de 30 projetos entregues** e **mais de 4 anos de experiência**.
+**Estratégia, design, código e infraestrutura no mesmo lugar.** Na GBM eu cuido de cada projeto do começo ao fim, com atendimento direto e sem intermediários: suporte e infraestrutura de TI, domínio, DNS e e-mail, sites publicados com HTTPS, Instagram e identidade visual. São **mais de 30 projetos entregues**, **cerca de 40 clientes atendidos** desde 2024 em São Sebastião e Ubatuba e **mais de 4 anos de experiência**.
 
 <!-- auto:servicos -->
 <p align="center">
+  <kbd>Suporte e Infraestrutura de TI</kbd>
+  <kbd>Domínio, DNS e E-mail</kbd>
+  <kbd>Deploy com HTTPS</kbd>
   <kbd>Desenvolvimento Web</kbd>
+  <kbd>Dashboards de Indicadores</kbd>
   <kbd>Design Visual</kbd>
   <kbd>Programação</kbd>
   <kbd>Gerenciamento de Conteúdo</kbd>
@@ -503,6 +561,22 @@ Participo de olimpíadas desde 2021 e, mais recentemente, também de congresso, 
   <kbd>Edição de Imagens</kbd>
 </p>
 <!-- /auto:servicos -->
+
+### 🤝 Alguns clientes
+
+Pequenas empresas e profissionais liberais do Litoral Norte que confiaram a TI e a presença digital à GBM.
+
+<!-- auto:clientes -->
+<table>
+  <tr><th align="left">Cliente</th><th align="left">O que fiz</th></tr>
+  <tr><td><b>Taiga Contabilidade</b></td><td>Dashboards de indicadores para as rotinas contábeis e administrativas, e suporte técnico</td></tr>
+  <tr><td><b>Noori Contabilidade</b></td><td>Consultoria de TI</td></tr>
+  <tr><td><b>Loc Andaimes</b></td><td>Site institucional, gerenciamento do Instagram e suporte técnico</td></tr>
+  <tr><td><b>Relicário P2</b></td><td>Site institucional</td></tr>
+  <tr><td><b>Luiz Cesar Corretor de Imóveis</b></td><td>Site imobiliário com catálogo, busca e painel de gestão, em PHP e MySQL</td></tr>
+  <tr><td><b>Portfel</b></td><td>Suporte técnico aos consultores financeiros</td></tr>
+</table>
+<!-- /auto:clientes -->
 
 ### 🚀 Sites e projetos no ar
 
